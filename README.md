@@ -58,7 +58,7 @@ exceptions only): see [USAGE — Inject the translator](docs/USAGE.md#inject-the
 
 ## Requirements
 
-- PHP >= 8.2, < 8.6
+- PHP >= 8.2, < 8.7
 - Symfony 6.4, 7.4, 8.0, or 8.1 (see `composer.json`; CI exercises 6.4, 7.4, 8.0, and 8.1)
 - `stichoza/google-translate-php` ^5.1
 

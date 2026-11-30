@@ -43,6 +43,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### Fixed
 
 - Demo forms render a CSRF token
+- Demo: Symfony 8.2.
 
 
 ## [1.4.1] - 2026-11-12

@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## Table of contents
 
 - [[Unreleased]](#unreleased)
+- [[1.4.2] - 2026-12-13](#142---2026-12-13)
 - [[1.4.1] - 2026-11-12](#141---2026-11-12)
 - [[1.4.0] - 2026-11-12](#140---2026-11-12)
 - [[1.3.1] - 2026-11-11](#131---2026-11-11)
@@ -30,6 +31,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.4.2] - 2026-12-13
+
 ### Documentation
 
 - Spec Kit baseline: `code-inventory.md` maps all 15 `src/` files again (the 1.4 translation port, exception hierarchy and `Worker\UnitOfWorkFrames` were missing) and `spec.md` gains `FR-PORT-001` and `FR-ERR-001` (REQ-SPECKIT-001/003).
@@ -44,7 +47,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Demo forms render a CSRF token
 - Demo: Symfony 8.2.
-
 
 ## [1.4.1] - 2026-11-12
 
@@ -243,6 +245,7 @@ Documentation: wave-1 REQ compliance (README, CONTRIBUTING, issue templates, TOC
 
 - **Worker safety (Igor):** justified `// @igor-ignore` annotations and/or `ResetInterface` / request-scoped fixes so `make igor` passes on package `src/`.
 
+[1.4.2]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.4.2
 [1.4.1]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.4.1
 [1.4.0]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.4.0
 [1.3.1]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.3.1
@@ -363,7 +366,7 @@ First public release of `nowo-tech/google-translate-php-bundle`.
 - Threat model and 12.4.1 release checklist in [SECURITY.md](SECURITY.md).
 - REQ-SEC-004 Pass (conditional): residual risk from unofficial Google scrape and trusted HTTPS URL hosts — see monorepo security analysis.
 
-[Unreleased]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/compare/v1.4.1...HEAD
+[Unreleased]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/compare/v1.4.2...HEAD
 [1.0.7]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.0.7
 [1.0.6]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.0.6
 [1.0.5]: https://github.com/nowo-tech/GoogleTranslatePhpBundle/releases/tag/v1.0.5
